@@ -1,5 +1,5 @@
 
-# Network Traffic Capture and Protocol Analysis
+# Network Traffic Analysis
 
 ## Project Overview
 
