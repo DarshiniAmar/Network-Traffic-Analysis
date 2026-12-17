@@ -3,7 +3,7 @@
 
 ## 1. Objective
 
-To capture network traffic using Wireshark, analyze the captured packets, identify different network protocols, examine packet details, and export the capture as a `.pcap` file.
+To capture network traffic using Wireshark, analyze captured packets, identify different network protocols, examine packet details, and save the captured traffic in PCAP format.
 
 ## 2. Tools Used
 
@@ -16,28 +16,25 @@ To capture network traffic using Wireshark, analyze the captured packets, identi
 
 ### Step 1: Open Wireshark
 
-Opened the installed Wireshark application and viewed the available network interfaces.
+Opened Wireshark and viewed the available network interfaces.
 
 ### Step 2: Select Network Interface
 
-Selected the active network interface (Wi-Fi or Ethernet) to monitor network communication.
+Selected the active network interface to monitor network communication.
 
 ### Step 3: Start Packet Capture
 
-Started capturing packets on the selected network interface.
+Started capturing network packets on the selected interface.
 
 ### Step 4: Generate Network Traffic
 
-Generated network traffic by:
-
-- Visiting websites using Google Chrome.
-- Executing the following command in Command Prompt:
+Generated network traffic by visiting websites using Google Chrome and executing the following command in Command Prompt:
 
 ```cmd
 ping google.com
 ```
 
-Allowed Wireshark to capture network traffic for approximately one minute.
+Captured network traffic for approximately one minute.
 
 ### Step 5: Stop Packet Capture
 
@@ -45,21 +42,17 @@ Stopped the capture after collecting network packets. The captured packets were 
 
 ### Step 6: Apply Protocol Filters
 
-Used Wireshark display filters to identify and analyze different protocols.
+Applied the following display filters to identify different protocols:
 
-The following filters were tested:
-
-| Protocol | Display Filter | Purpose |
+| Protocol | Filter | Purpose |
 |---|---|---|
 | DNS | `dns` | Displays domain name lookup packets. |
 | TCP | `tcp` | Displays TCP communication packets. |
 | ICMP | `icmp` | Displays network diagnostic packets. |
 
-### Step 7: Examine Packet Details
+### Step 7: Analyze Packet Details
 
-Selected individual packets and examined the available packet information.
-
-The following details were observed:
+Selected individual packets and examined the following information:
 
 - Frame number and packet length.
 - Source and destination MAC addresses.
@@ -69,9 +62,9 @@ The following details were observed:
 
 ### Step 8: Export Packet Capture
 
-Saved the captured network traffic using the **File → Save As** option.
+Saved the captured network traffic in PCAP format using **File → Save As**.
 
-Exported the capture in PCAP format with the filename:
+The exported file is named:
 
 `network-traffic.pcap`
 
@@ -79,38 +72,49 @@ Exported the capture in PCAP format with the filename:
 
 ### DNS (Domain Name System)
 
-- Used to translate domain names into IP addresses.
-- Helps devices locate websites and other network services.
+- Translates domain names into IP addresses.
+- Helps devices locate websites and network services.
 
 ### TCP (Transmission Control Protocol)
 
 - Provides reliable communication between devices.
-- Helps ensure data is delivered correctly.
+- Ensures data is delivered in the correct order.
 
 ### ICMP (Internet Control Message Protocol)
 
 - Used for network diagnostics and error reporting.
-- Commonly used by the ping command to test network connectivity.
-
-**Note:** Include only the protocols that were actually present in your capture.
+- Commonly used by the ping command to test connectivity.
 
 ## 5. Observations and Findings
 
-- Successfully captured network packets using Wireshark.
-- Generated network traffic through website browsing and the ping command.
-- Applied protocol-based display filters.
-- Identified different network protocols in the captured traffic.
+- Successfully captured network traffic using Wireshark.
+- Generated traffic through website browsing and the ping command.
+- Applied DNS, TCP, and ICMP display filters.
+- Identified different protocols in the captured packets.
 - Examined packet headers and communication details.
-- Exported the captured traffic into a `.pcap` file.
+- Exported the captured traffic as a PCAP file.
 
-## 6. Project Files
+## 6. Project Structure
 
-| File / Folder | Description |
-|---|---|
-| `REPORT.md` | Project documentation and findings. |
-| `network-traffic.pcap` | Captured network traffic. |
-| `screenshots/` | Screenshots of the capture and analysis process. |
+```text
+Packets report/
+└── network-traffic.pcap
+
+Report/
+├── network-traffic.pcap
+└── report.md
+
+Screenshots/
+├── 01-Wireshark.png
+├── 02-packets capture.png
+├── 03-dns packets.png
+├── 04-tcp packets.png
+├── 05-icmp packets.png
+└── 06-specific packet analysis.png
+```
 
 ## 7. Conclusion
 
-Successfully performed network traffic capture and protocol analysis using Wireshark. Captured packets, applied protocol filters, examined packet details, and exported the captured traffic in PCAP format. This task provided practical knowledge of network communication and packet analysis.
+Successfully performed network traffic capture and protocol analysis using Wireshark. Captured packets, applied protocol filters, identified different network protocols, examined packet details, and exported the captured traffic in PCAP format.
+
+This task provided practical knowledge of network communication, packet inspection, and protocol analysis.
