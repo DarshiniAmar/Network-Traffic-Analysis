@@ -101,7 +101,6 @@ Packets report/
 └── network-traffic.pcap
 
 Report/
-├── network-traffic.pcap
 └── report.md
 
 Screenshots/
